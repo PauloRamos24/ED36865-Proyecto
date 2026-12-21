@@ -1,0 +1,14 @@
+Lunes-Miercoles-Viernes|07:00|09:00
+Lunes-Miercoles-Viernes|09:00|11:00
+Lunes-Miercoles-Viernes|11:00|13:00
+Lunes-Miercoles-Viernes|13:00|15:00
+Lunes-Miercoles-Viernes|15:00|17:00
+Lunes-Miercoles-Viernes|17:00|19:00
+Lunes-Miercoles-Viernes|19:00|21:00
+Martes-Jueves|07:00|09:00
+Martes-Jueves|09:00|11:00
+Martes-Jueves|11:00|13:00
+Martes-Jueves|13:00|15:00
+Martes-Jueves|15:00|17:00
+Martes-Jueves|17:00|19:00
+Martes-Jueves|19:00|21:00

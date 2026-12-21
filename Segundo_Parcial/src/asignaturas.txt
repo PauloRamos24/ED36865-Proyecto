@@ -1,0 +1,7 @@
+10001|Calculo Diferencial|1|1
+10002|Asignatura General|1|1
+10003|Asignatura General|1|1
+10004|Programacion Orientada A Objetos|1|1
+10005|Calculo Integral|2|1
+10006|Calculo Diferencial|1|7
+10007|Modelos Discretos Para Ingenieria So|1|1
